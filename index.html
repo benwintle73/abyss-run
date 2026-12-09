@@ -934,8 +934,8 @@ setInterval(()=>{if(state==='hangar')$('#resetVal').textContent=fmtReset()},2000
   setTimeout(()=>toast(first?'Welcome aboard. Starter credits +'+bonus:'Day '+S.streak+' streak · daily bonus +'+bonus+' credits'),700)}})();
 
 /* ================= Leaderboard (Supabase) ================= */
-const SB_URL='https://nkkhbtrrytctpfwjenrz.supabase.co/rest/v1/rpc/';
-const SB_KEY='sb_publishable_1bZLkfdxFTM4w3SWqPklDw_l3leLxxl';
+const SB_URL='https://ykhrfyodjlccxytkjfvm.supabase.co/rest/v1/rpc/';
+const SB_KEY='sb_publishable_bhXtIIz0IBX7HoqDyrYS4w_WYC6aIj3';
 if(!S.pid){S.pid=(crypto.randomUUID?crypto.randomUUID():'10000000-1000-4000-8000-100000000000'.replace(/[018]/g,c=>(c^crypto.getRandomValues(new Uint8Array(1))[0]&15>>c/4).toString(16)));save()}
 if(!S.name){S.name='Diver'+Math.floor(100+Math.random()*900);save()}
 let lbRows=null,lbErr=false;
